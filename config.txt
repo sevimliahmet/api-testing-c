@@ -1,0 +1,5 @@
+BASE_URL=https://jsonplaceholder.typicode.com
+GET_ID=1
+INVALID_ID=999999
+MAX_RESPONSE_MS=1000
+

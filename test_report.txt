@@ -1,0 +1,59 @@
+API TEST REPORT
+================
+Generated: Thu Dec 18 15:39:28 2025
+
+BASE_URL=https://jsonplaceholder.typicode.com
+STRICT_MODE=0
+TIMEOUT_MS=3000
+RETRY_COUNT=2
+RETRY_WAIT_MS=300
+
+[GET TEST] PASS ✅
+METHOD: GET
+URL:    https://jsonplaceholder.typicode.com/posts/1
+STATUS: 200
+TIME:   14.07 ms
+REQUEST_BODY(200): <none>
+RESPONSE_BODY(200): {   "userId": 1,   "id": 1,   "title": "sunt aut facere repellat provident occaecati excepturi optio reprehenderit",   "body": "quia et suscipit\nsuscipit recusandae consequuntur expedita et cum\nrepr ...
+
+[NEGATIVE GET (404)] PASS ✅
+METHOD: GET
+URL:    https://jsonplaceholder.typicode.com/posts/999999
+STATUS: 404
+TIME:   12.51 ms
+REQUEST_BODY(200): <none>
+RESPONSE_BODY(200): {}
+
+[POST TEST] PASS ✅
+METHOD: POST
+URL:    https://jsonplaceholder.typicode.com/posts
+STATUS: 201
+TIME:   14.46 ms
+REQUEST_BODY(200): { "title": "hello", "body": "from C", "userId": 1 }
+RESPONSE_BODY(200): {   "title": "hello",   "body": "from C",   "userId": 1,   "id": 101 }
+
+[PATCH TEST] PASS ✅
+METHOD: PATCH
+URL:    https://jsonplaceholder.typicode.com/posts/1
+STATUS: 200
+TIME:   18.52 ms
+REQUEST_BODY(200): { "title": "patched from C" }
+RESPONSE_BODY(200): {   "userId": 1,   "id": 1,   "title": "patched from C",   "body": "quia et suscipit\nsuscipit recusandae consequuntur expedita et cum\nreprehenderit molestiae ut ut quas totam\nnostrum rerum est aute ...
+
+[EDGE PATCH] PASS ✅
+METHOD: PATCH
+URL:    https://jsonplaceholder.typicode.com/posts/999999
+STATUS: 200
+TIME:   8.00 ms
+REQUEST_BODY(200): { "title": "edge patched" }
+RESPONSE_BODY(200): {   "title": "edge patched" }
+
+[DELETE TEST] PASS ✅
+METHOD: DELETE
+URL:    https://jsonplaceholder.typicode.com/posts/1
+STATUS: 200
+TIME:   17.81 ms
+REQUEST_BODY(200): <none>
+RESPONSE_BODY(200): {}
+
+SUMMARY: ALL TESTS PASSED
