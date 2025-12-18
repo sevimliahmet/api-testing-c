@@ -45,3 +45,4 @@ Negative PATCH test: geçersiz endpoint -> 404
 
 DELETE test: kayıt silme -> (API davranışına göre 200/204)
 
+# api-testing-c
